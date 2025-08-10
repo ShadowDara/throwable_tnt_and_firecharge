@@ -4,6 +4,8 @@
 
 ---
 
+### [Downlaod here](https://modrinth.com/datapack/throwable-tnt-and-fire-charge/versions)
+
 This datapack introduces two new throwable items: **Throwable TNT** and **Throwable Fire Charge**, adding a fun and explosive twist to your Minecraft experience. With just a simple right-click, you can throw these items to create chaos and destruction, making them ideal for combat, traps, or simply trolling your friends in creative ways. 
 
 ### **Crafting**:
